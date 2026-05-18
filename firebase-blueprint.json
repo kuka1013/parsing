@@ -1,0 +1,21 @@
+{
+  "entities": {
+    "Status": {
+      "title": "Status",
+      "description": "Business status marked by users",
+      "type": "object",
+      "properties": {
+        "businessId": { "type": "string" },
+        "status": { "type": "string", "enum": ["none", "interested", "rejected"] },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["businessId", "status", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/statuses/{businessId}": {
+      "schema": "Status",
+      "description": "Global statuses for businesses"
+    }
+  }
+}

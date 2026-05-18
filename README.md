@@ -1,11 +1,44 @@
-<div align="center">
+# Бизнес-радар МСК
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Интерактивная карта организаций Москвы и Московской области на базе данных OpenStreetMap (Overpass API).
 
-  <h1>Built with AI Studio</h2>
+## Возможности
+- Отображение организаций по районам Москвы.
+- Фильтрация по типам бизнеса и статусам (В работе, Отказ).
+- Поиск по названию и адресу.
+- Прямые ссылки на Яндекс.Карты для каждой организации.
+- Полноэкранная карта с кластеризацией маркеров.
+- Статистика по выбранному району.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Технологии
+- **Frontend**: React, Vite, Tailwind CSS, Framer Motion, Lucide React, @pbe/react-yandex-maps.
+- **Backend**: Node.js, Express, osmtogeojson.
+- **Данные**: Overpass API (OpenStreetMap).
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Установка и запуск
 
-</div>
+### Требования
+- Node.js 18+
+- npm или yarn
+
+### Локальный запуск
+1. Клонируйте репозиторий.
+2. Установите зависимости:
+   ```bash
+   npm install
+   ```
+3. Запустите проект в режиме разработки:
+   ```bash
+   npm run dev
+   ```
+4. Откройте браузер по адресу `http://localhost:3000`.
+
+### Сборка для продакшена
+```bash
+npm run build
+npm start
+```
+
+## Информация о данных
+Проект использует публичные серверы Overpass API. Для стабильной работы внедрено кеширование запросов на стороне сервера (1 час).
+Nominatim используется для получения границ районов.

@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --color-background: #F8FAFC;
+  --color-foreground: #0F172A;
+  --color-accent: #2563EB;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+/* Hide Yandex Map Promotional Overlays */
+[class*="copyright"], [class*="gototech"], [class*="gotoymaps"], [class*="promo"] {
+  display: none !important;
+}
+
+.ymaps-2-1-79-map-copyrights-promo, .ymaps-2-1-79-copyright__wrap {
+  display: none !important;
+}
+
